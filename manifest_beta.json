@@ -1,27 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.8",
+  "version": "0.1.0-beta.9",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
   "title": "EOS P2P Optimization, Dead-Reckoning & FPS/Relay HUD",
   "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.8\nEnforced EOS AllowRelays + 2MB P2P packet queue with NAT/Direct/Relay diagnostics\nUpgraded partner movement sync to 30Hz with bounded dead-reckoning prediction\nSynced moving platforms, sentinels, and pulsing vents via shared unreliable stage clock\nAdded Direct/Relay (D/R) indicator and live FPS counter in HUD + reduced UI frame overhead",
   "released_at": "2026-12-20",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.8/SunAndMoonTemple.pck",
-  "pck_sha256": "da9c0398d28fbb0ca8255efef17b64ed86123c17cdeda84e969733685ccc729f",
-  "pck_size": 114720004,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.9/SunAndMoonTemple.pck",
+  "pck_sha256": "6c54a929eabc7fa3ae90ecc20caa871b82564dd8d9c48e0004714113a2a462cc",
+  "pck_size": 114720196,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.1",
-      "from_sha256": "cf3b85071707dad3a29c2d9eada77d090594f0382decc6fcb98c9f006fca81cf",
-      "to_sha256": "ad710b028c1ddf957773623c14e56aea596c242a98876f21a5a33e11e0a0a62f",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.2/patch_0.1.0-beta.1_to_0.1.0-beta.2.snp",
-      "sha256": "fb20fa6bbeaca37c26c6c85975cfe145d8d8db07cecc7377c5e117e0591f11bc",
-      "size": 1588499
-    },
     {
       "from_version": "0.1.0-beta.2",
       "from_sha256": "ad710b028c1ddf957773623c14e56aea596c242a98876f21a5a33e11e0a0a62f",
@@ -101,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.8/patch_0.1.0-beta.6_to_0.1.0-beta.8.snp",
       "sha256": "60024524a1dabd1d6563b341a0b85f36e92681c4b80fb334f65e4eae7201c7c4",
       "size": 317015
+    },
+    {
+      "from_version": "0.1.0-beta.8",
+      "from_sha256": "da9c0398d28fbb0ca8255efef17b64ed86123c17cdeda84e969733685ccc729f",
+      "to_sha256": "6c54a929eabc7fa3ae90ecc20caa871b82564dd8d9c48e0004714113a2a462cc",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.9/patch_0.1.0-beta.8_to_0.1.0-beta.9.snp",
+      "sha256": "c0ce378e2f72d3cabe6100545bd08ec90aab581826034bb32acf6cb2879f8c03",
+      "size": 125157
+    },
+    {
+      "from_version": "0.1.0-beta.7",
+      "from_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
+      "to_sha256": "6c54a929eabc7fa3ae90ecc20caa871b82564dd8d9c48e0004714113a2a462cc",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.9/patch_0.1.0-beta.7_to_0.1.0-beta.9.snp",
+      "sha256": "c6f6066b1cf0968a54ed6a1b4a56a2295a4261c29f8edd2954a4ae9cdd4b7eeb",
+      "size": 226818
     }
   ]
 }
