@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.1/SunAndMoonLauncher.exe",
-  "exe_sha256": "8724775f1b736527aa9382444cef9af4a4af3fa746860fbb97db711e25eb3ab9",
-  "exe_size": 8056320,
-  "notes": "- Self-updating Launcher via launcher_manifest.json\n- Unified LIVE / BETA channel switcher (optional invite code)\n- Install folder picker & real Pause/Resume HTTP Range downloads\n- Duplicate-instance guard & Safe Mode (OpenGL3 1280x720)\n- Badr Dev links bar & safe Bug Report tool\n- Arabic / English UI toggle & display settings\n- Save Backup / Restore manager & System Tray alerts\n- Rich patch notes with inline HTTPS images",
+  "version": "1.0.2",
+  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.2/SunAndMoonLauncher.exe",
+  "exe_sha256": "91fcd06c1ad39cc4d833bcb8e9ae9b3b915bb9a2933c6465d0a9b8fc2dd916db",
+  "exe_size": 8053248,
+  "notes": "- Fixed EXE-only updates (like v0.1.0-beta.4 new game icon) being skipped when .pck SHA is unchanged\n- Formatted Free Disk space cleanly in GB (e.g. 37.7 GB instead of 38619.5 MB)\n- Keeps Play On renderer selector (Vulkan / DirectX 12 / OpenGL 3) beside PLAY",
   "released_at": "2026-12-20"
 }
