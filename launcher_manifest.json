@@ -1,8 +1,8 @@
 {
-  "version": "4.1.0",
-  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v4.1.0/SunAndMoonLauncher.exe",
-  "exe_sha256": "78b44b37606dfd95cb2f5d5a76a4b064fab240073825c3dfbaa6ced0d9d0b204",
-  "exe_size": 8024064,
+  "version": "1.0.0",
+  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.0/SunAndMoonLauncher.exe",
+  "exe_sha256": "73a54a84eb482754ac2722fab7328ffefeb87ac7731663fcbc9a2b66f0a5194f",
+  "exe_size": 8045568,
   "notes": "- Self-updating Launcher via launcher_manifest.json\n- Unified LIVE / BETA channel switcher (optional invite code)\n- Install folder picker & real Pause/Resume HTTP Range downloads\n- Duplicate-instance guard & Safe Mode (OpenGL3 1280x720)\n- Badr Dev links bar & safe Bug Report tool\n- Arabic / English UI toggle & display settings\n- Save Backup / Restore manager & System Tray alerts\n- Rich patch notes with inline HTTPS images",
   "released_at": "2026-12-20"
 }
