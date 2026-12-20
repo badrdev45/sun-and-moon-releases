@@ -1,1 +1,21 @@
-{"items":[{"title":"Closed Beta 0.1.0-beta.1 is Live!","date":"2026-12-20","body":"Thanks for testing Solaris \u0026 Lunaris! Report any bugs, trap timing issues, or online co-op feedback so we can fix them before the public release."}]}
+{
+  "items": [
+    {
+      "title": "Closed Beta 0.1.0-beta.1 is Live!",
+      "date": "2026-12-20",
+      "body": "Thanks for testing Solaris & Lunaris! Report any bugs, trap timing issues, or online co-op feedback so we can fix them before the public release.",
+      "image_url": ""
+    }
+  ],
+  "links": {
+    "discord_url": "",
+    "youtube_url": "",
+    "website_url": "",
+    "support_url": ""
+  },
+  "beta_code_sha256": "",
+  "beta_key_hashes": [
+    "6a07ea83e8fdea27b53d7f1933025f2385195f8f5648f5efbe6ec4c4228f9e18",
+    "f4feb749d3136230d2e73421a8eed379915514999787f557f161c269cb8c31b9"
+  ]
+}
