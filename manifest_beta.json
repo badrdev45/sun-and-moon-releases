@@ -1,35 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.11",
+  "version": "0.1.0-beta.12",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
-  "title": "-",
-  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.11\n-",
+  "title": "Smooth 75/144Hz Physics Interpolation & Zero-Jitter Netcode",
+  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.11\nEnabled Godot 4.7 Physics Interpolation (eliminates 60Hz-to-75Hz/144Hz judder across heroes, crates, platforms & camera)\nReplaced decaying prediction with monotonic forward velocity integration (zero backward rubber-band snaps)\nAdded 60Hz physics RX polling for DirectLink P2P, Peer FPS/Min/Jitter diagnostics tooltip, and fixed EOS network_type & AlreadyPending",
   "released_at": "2026-12-20",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.11/SunAndMoonTemple.pck",
-  "pck_sha256": "38226c1cd87daedff7f47f80791fa0bdf6bc7382b4ab2b26e150e9adf2becf0c",
-  "pck_size": 114744648,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/SunAndMoonTemple.pck",
+  "pck_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
+  "pck_size": 114745304,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.5",
-      "from_sha256": "8ff4cea0367f0b21bf7a445a8042ea3bfe61c69dd06a4ab878a655320496a142",
-      "to_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.6/patch_0.1.0-beta.5_to_0.1.0-beta.6.snp",
-      "sha256": "fdbf5f085f0740a3b0f5b8271868e4ca7ef0c9a6c44e0ddfd7d4b86bbed677a0",
-      "size": 120175
-    },
-    {
-      "from_version": "0.1.0-beta.3",
-      "from_sha256": "401d8215587614a00d1c7474bbbb1bef3c3022f2f6473546eedba9a687326faf",
-      "to_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.6/patch_0.1.0-beta.3_to_0.1.0-beta.6.snp",
-      "sha256": "4681a2e6c805de617d6b27ff5e4d7c45037365d0b277e5f2387f0150e41de489",
-      "size": 165458
-    },
     {
       "from_version": "0.1.0-beta.6",
       "from_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
@@ -109,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.11/patch_0.1.0-beta.9_to_0.1.0-beta.11.snp",
       "sha256": "2a91cbc2c2a77bf726e41262e258544215b15ee83fd55b20be09190851e77112",
       "size": 199864
+    },
+    {
+      "from_version": "0.1.0-beta.11",
+      "from_sha256": "38226c1cd87daedff7f47f80791fa0bdf6bc7382b4ab2b26e150e9adf2becf0c",
+      "to_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/patch_0.1.0-beta.11_to_0.1.0-beta.12.snp",
+      "sha256": "f9ff80857ac16784a5ffbc4504b6d4fa6f88c257d951aa4bcf2cd4cec5a7430c",
+      "size": 54301
+    },
+    {
+      "from_version": "0.1.0-beta.10",
+      "from_sha256": "d58427bf8c965ee44a5cac417b1fe1a90284ac8dba77214b808dcc170546dfaf",
+      "to_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/patch_0.1.0-beta.10_to_0.1.0-beta.12.snp",
+      "sha256": "e5f0be9478a9ac2855b8bcd28bffa7170ca00aea00f2d3593e4c717e4382e407",
+      "size": 213772
     }
   ]
 }
