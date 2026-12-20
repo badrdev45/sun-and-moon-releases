@@ -1,35 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.12",
+  "version": "0.1.0-beta.11",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
-  "title": "Smooth 75/144Hz Physics Interpolation & Zero-Jitter Netcode",
-  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.11\nEnabled Godot 4.7 Physics Interpolation (eliminates 60Hz-to-75Hz/144Hz judder across heroes, crates, platforms & camera)\nReplaced decaying prediction with monotonic forward velocity integration (zero backward rubber-band snaps)\nAdded 60Hz physics RX polling for DirectLink P2P, Peer FPS/Min/Jitter diagnostics tooltip, and fixed EOS network_type & AlreadyPending",
+  "title": "Single Eclipse Portal, Tall Gates, Crate Fix & Matte Stone",
+  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.11\nReplaced dual exit doors with one shared swirling Eclipse Portal across all 100 stages with cinematic walk-in/shrink entry animation\nSealed all vertical gates to ceiling (GateBulkhead) and raised open-sky barriers so heroes cannot jump over doors\nFixed push crate AABB scaling (1:1 snug rune band), lift/plate spacing, and online stability\nRemoved glossy floor reflections and blinding plate/bridge glare for matte ancient stone\nIncludes Godot 4.7 Physics Interpolation + zero-jitter forward velocity netcode + DirectLink P2P stats",
   "released_at": "2026-12-20",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/SunAndMoonTemple.pck",
-  "pck_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
-  "pck_size": 114745304,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.11/SunAndMoonTemple.pck",
+  "pck_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
+  "pck_size": 114753480,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.6",
-      "from_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
-      "to_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.7/patch_0.1.0-beta.6_to_0.1.0-beta.7.snp",
-      "sha256": "7c12545a8a9638027ed1adbc13224bcd4b5c86764cb2f67421943b0552ddc2ea",
-      "size": 284963
-    },
-    {
-      "from_version": "0.1.0-beta.5",
-      "from_sha256": "8ff4cea0367f0b21bf7a445a8042ea3bfe61c69dd06a4ab878a655320496a142",
-      "to_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.7/patch_0.1.0-beta.5_to_0.1.0-beta.7.snp",
-      "sha256": "5d9f1d0c617ce94325b04afa7ff738be77598668671e276fbff69aac44113d25",
-      "size": 329463
-    },
     {
       "from_version": "0.1.0-beta.7",
       "from_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
@@ -109,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/patch_0.1.0-beta.10_to_0.1.0-beta.12.snp",
       "sha256": "e5f0be9478a9ac2855b8bcd28bffa7170ca00aea00f2d3593e4c717e4382e407",
       "size": 213772
+    },
+    {
+      "from_version": "0.1.0-beta.12",
+      "from_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
+      "to_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.11/patch_0.1.0-beta.12_to_0.1.0-beta.11.snp",
+      "sha256": "4f545465ca3b422fa9a1162d50b4db71a64ca764bfbfba688963338f761f85e0",
+      "size": 184804
+    },
+    {
+      "from_version": "0.1.0-beta.11",
+      "from_sha256": "38226c1cd87daedff7f47f80791fa0bdf6bc7382b4ab2b26e150e9adf2becf0c",
+      "to_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.11/patch_0.1.0-beta.11_to_0.1.0-beta.11.snp",
+      "sha256": "0175bfb824410477c60818013baf66b9dd155ccc6ef7cf717815079f76059acb",
+      "size": 187727
     }
   ]
 }
