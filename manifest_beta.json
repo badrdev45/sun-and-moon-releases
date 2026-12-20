@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.6",
+  "version": "0.1.0-beta.7",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
-  "title": "Major Online Lag, Animation & Sync Fix",
-  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.6\n- Fixed EOSG unreliable_ordered fallback causing severe head-of-line blocking lag and rubber-banding\n- Switched hero and crate movement streams to pure unreliable + monotonic seq ordering (70-85% less relay traffic)\n- Fixed remote partner stuck in crouched Jump pose (synced grounded/on_floor state for crisp Idle/Walk/Run/Jump)\n- Made hazard/trap hits client-authoritative with synced shatter/respawn VFX (no phantom deaths or lives desync)\n- Synced relic pickups, sector clear victory celebration, and disabled time-scale hitstop hitches online\n- Includes join sync_chamber hold, Sun/Moon collision separation, and twin_wings spawn fixes",
+  "title": "Arabic UI, Fresnel Shield, Wider Camera & Leaner Build",
+  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.7\n- Added full in-game Arabic / English language toggle (Title Screen & Settings) with RTL connected text\n- Upgraded Armor Shield to a crisp Fresnel rim shader so characters stay crystal-clear inside\n- Widened Co-op camera framing so both Sun & Moon exit doors stay visible from spawn\n- Aligned Title Screen heroes directly inside their glowing plinths\n- Brightened dark stonework realms (France, China, Brazil, Japan, Norway, Atlantis)\n- Excluded ~8.4 MB of unused legacy assets from export & fixed audio shutdown cleanup",
   "released_at": "2026-12-20",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.6/SunAndMoonTemple.pck",
-  "pck_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
-  "pck_size": 124235324,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.7/SunAndMoonTemple.pck",
+  "pck_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
+  "pck_size": 114709524,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
@@ -69,6 +69,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.6/patch_0.1.0-beta.3_to_0.1.0-beta.6.snp",
       "sha256": "4681a2e6c805de617d6b27ff5e4d7c45037365d0b277e5f2387f0150e41de489",
       "size": 165458
+    },
+    {
+      "from_version": "0.1.0-beta.6",
+      "from_sha256": "546c15a77118c58b671c3587317eb767832680550eb5d3a11d4a8764eda1c3d5",
+      "to_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.7/patch_0.1.0-beta.6_to_0.1.0-beta.7.snp",
+      "sha256": "7c12545a8a9638027ed1adbc13224bcd4b5c86764cb2f67421943b0552ddc2ea",
+      "size": 284963
+    },
+    {
+      "from_version": "0.1.0-beta.5",
+      "from_sha256": "8ff4cea0367f0b21bf7a445a8042ea3bfe61c69dd06a4ab878a655320496a142",
+      "to_sha256": "afb450d5e17ccc2524b38808e6f9fff38deda8dbe72c099e61f04d9f4cbc268e",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.7/patch_0.1.0-beta.5_to_0.1.0-beta.7.snp",
+      "sha256": "5d9f1d0c617ce94325b04afa7ff738be77598668671e276fbff69aac44113d25",
+      "size": 329463
     }
   ]
 }
