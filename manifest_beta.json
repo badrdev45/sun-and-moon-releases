@@ -1,35 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.17",
+  "version": "0.1.0-beta.18",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
-  "title": "Epic Games Login, Friends & AAA Hair Update",
-  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.17\n\n### Epic Games Account & Friends System\n- Restored full **Epic Games Account Sign-In** (auto-restores saved sessions on launch + browser sign-in + Sign Out).\n- **Online Co-op Gate:** Online Co-op (2–5P), Friends, and Squad Invites now require an active Epic Games Account (Solo + AI and Local 2P remain playable offline).\n- Added full **Epic Friends Panel**: live Online / In-Game / Away / Offline status, Rich Presence, Add Friend by Epic Display Name, Accept/Decline Friend Requests, **Invite to Squad**, **Join Friend**, global incoming Squad Invite popup banner, and **Epic Social Overlay (`Shift+F3`)**.\n- Linked coins & unlocked gear profile automatically to each player's Epic Games Account.\n\n### AAA Hair & Visual Polish\n- Removed all legacy non-AAA hairstyles and unused textures (**~38 MB smaller game package!**), keeping the 3 upgraded AAA hairstyles (Wolf Cut, Ponytail, Wavy Bob) with **TAA + Alpha-Hash**, **SpringBone aerodynamics**, and natural **skin-rooted hairline blending**.\n- Full bilingual **English & Arabic** UI localization across all new Epic Login, Auth Gate, and Friends menus.",
+  "title": "Premium Frosted-Glass AAA UI Redesign",
+  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.18\n\n### Premium AAA UI Overhaul\n- Unified the Main Menu & Expedition Hub into **one clean cinematic Citadel Lobby** so the 3D temple & heroes take center stage with zero box clutter.\n- Added a **borderless floating Top Navigation Ribbon** (`PLAY · STUDIO · ATLAS · FRIENDS`) with a compact translucent Profile Pill and clean ghost utility icons.\n- Upgraded panels with a custom **GPU Frosted Acrylic Glass blur shader** and a sculpted **metallic brushed-gold Play CTA** with smooth hover glow & light sweep.\n- Streamlined the **Epic Friends Drawer**, **Online Squad Dock**, and **Epic Sign-In Gate** into matching frosted-glass cards.\n- Fixed dynamic **Arabic & English** localization sync across all stage cards, difficulty badges, mode toggles, and squad rosters.",
   "released_at": "2026-12-21",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.17/SunAndMoonTemple.pck",
-  "pck_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
-  "pck_size": 153576412,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.18/SunAndMoonTemple.pck",
+  "pck_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
+  "pck_size": 153579848,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.11",
-      "from_sha256": "38226c1cd87daedff7f47f80791fa0bdf6bc7382b4ab2b26e150e9adf2becf0c",
-      "to_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/patch_0.1.0-beta.11_to_0.1.0-beta.12.snp",
-      "sha256": "f9ff80857ac16784a5ffbc4504b6d4fa6f88c257d951aa4bcf2cd4cec5a7430c",
-      "size": 54301
-    },
-    {
-      "from_version": "0.1.0-beta.10",
-      "from_sha256": "d58427bf8c965ee44a5cac417b1fe1a90284ac8dba77214b808dcc170546dfaf",
-      "to_sha256": "773533d015858ab2cbb1cb1167e468e2db15894597b85604528cd394c41e273e",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.12/patch_0.1.0-beta.10_to_0.1.0-beta.12.snp",
-      "sha256": "e5f0be9478a9ac2855b8bcd28bffa7170ca00aea00f2d3593e4c717e4382e407",
-      "size": 213772
-    },
     {
       "from_version": "0.1.0-beta.11",
       "from_sha256": "38226c1cd87daedff7f47f80791fa0bdf6bc7382b4ab2b26e150e9adf2becf0c",
@@ -109,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.17/patch_0.1.0-beta.15_to_0.1.0-beta.17.snp",
       "sha256": "c99935349dab97f986158c4d838b35fd00a340ca1f31cc7e2320a711aeb7eb30",
       "size": 22933699
+    },
+    {
+      "from_version": "0.1.0-beta.17",
+      "from_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
+      "to_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.18/patch_0.1.0-beta.17_to_0.1.0-beta.18.snp",
+      "sha256": "b0216a2fd84ba240f31b9efd7cf7cc246f8a8c8bdb00d35383ddcecd17566ab8",
+      "size": 189409
+    },
+    {
+      "from_version": "0.1.0-beta.16",
+      "from_sha256": "84fbe22346b2b76ab9818b9283016b77c55c63e65d772dfd25b7eabafc4b0be2",
+      "to_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.18/patch_0.1.0-beta.16_to_0.1.0-beta.18.snp",
+      "sha256": "06fb1ed00ef68e8499416700421354c0c0355c366138096653615976dfb5c3ed",
+      "size": 22816175
     }
   ]
 }
