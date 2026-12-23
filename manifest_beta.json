@@ -1,35 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.20",
-  "exe_version": "0.1.0-beta.4",
-  "min_exe_version": "0.1.0-beta.4",
-  "title": "AAA Wardrobe (53 Items) + Full Glitch & Clipping Fix",
-  "patch_notes": "- Added 53 AAA wardrobe items (27 Lunaris / 26 Solaris): Eyewear, Jackets, Pants, Helmets & Shoes\n- Integrated ARMOR & GEAR tabs in Character Studio with auto-focus camera & 53 thumbnails\n- Fixed TressFXHair spikes when swapping outfits or focusing on shoes (simulate_offscreen enabled)\n- Added smart runtime layer fitting (pants tucked smoothly into boots/jackets, base belts hidden)\n- Trimmed glove forearm cuffs under jackets while keeping full hands & fingers intact\n- Re-baked & polished leather, silk tie (burgundy), ivory tuxedo, long duster (leg weights) & AR glass lenses\n- Fixed Lunaris AeroVisor strap alignment, ValkyrieHorned sapphire crystals, CorinthianGold bronze & SolarApexMoto gold visor\n- Patched all embedded GLB textures to lossless PNG for clean Godot 4.7.2 loading\n- Performance & stability: Alt+Tab/minimize render pause + updated live Studio hair settle",
+  "version": "0.1.0-beta.21",
+  "exe_version": "0.1.0-beta.1",
+  "min_exe_version": "0.1.0-beta.1",
+  "title": "Hair Export Fix + Lighter Graphics",
+  "patch_notes": "- Fixed TressFX hair missing in exported builds (all hairstyles & beards now load correctly)\n- Reduced sky texture memory (3 HDR skies compressed, about 90 MB less VRAM)\n- Removed unused test assets from the build (PCK 567 MB -> 487 MB)",
   "released_at": "2026-12-23",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/SunAndMoonTemple.pck",
-  "pck_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
-  "pck_size": 594214804,
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/SunAndMoonTemple.pck",
+  "pck_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
+  "pck_size": 510628060,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.14",
-      "from_sha256": "fe49d358f8840e7f569037b7036f3d3a0435b926170cda803c73bf095f0a8373",
-      "to_sha256": "a63af1162b8083b33205944f439bae1f4910a9fe30a21c5d721b3baabb026e91",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.15/patch_0.1.0-beta.14_to_0.1.0-beta.15.snp",
-      "sha256": "213d6dde573824105b54a2ed9744c65f7ae53ddb182697862beb89457c3e804e",
-      "size": 23158312
-    },
-    {
-      "from_version": "0.1.0-beta.13",
-      "from_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
-      "to_sha256": "a63af1162b8083b33205944f439bae1f4910a9fe30a21c5d721b3baabb026e91",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.15/patch_0.1.0-beta.13_to_0.1.0-beta.15.snp",
-      "sha256": "a08f2fdd717a9f94c1dc6a3c8bd89460b16d17c7eebb97bab21e61dd8ed818d5",
-      "size": 31071549
-    },
     {
       "from_version": "0.1.0-beta.15",
       "from_sha256": "a63af1162b8083b33205944f439bae1f4910a9fe30a21c5d721b3baabb026e91",
@@ -109,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/patch_0.1.0-beta.18_to_0.1.0-beta.20.snp",
       "sha256": "ee69be5a5f956cf99776f07da19ea04bd44778ebe516240793af6f869a009a47",
       "size": 379176518
+    },
+    {
+      "from_version": "0.1.0-beta.20",
+      "from_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
+      "to_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/patch_0.1.0-beta.20_to_0.1.0-beta.21.snp",
+      "sha256": "965d9eb26b0961b6a79131a312df72b057cb9e2031612504172d599d382ee1e5",
+      "size": 28928107
+    },
+    {
+      "from_version": "0.1.0-beta.19",
+      "from_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
+      "to_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/patch_0.1.0-beta.19_to_0.1.0-beta.21.snp",
+      "sha256": "c55ba2049467ff090f2881b604ca6c03c44e44d113ef799703e234c0fef5527e",
+      "size": 322027975
     }
   ]
 }
