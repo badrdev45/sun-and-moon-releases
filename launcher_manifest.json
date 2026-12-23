@@ -1,8 +1,8 @@
 {
   "version": "1.0.3",
   "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.3/SunAndMoonLauncher.exe",
-  "exe_sha256": "a7be80dd1cbefb2ca0f9a18d94ecf331f5ae926bf2c183ec6ed4d6a3656eac34",
-  "exe_size": 8078336,
-  "notes": "- Complete minimal, premium full-bleed redesign (removed cluttered left sidebar)\n- Whisper-thin floating top bar with LIVE / BETA switcher, EN / AR toggle, and glass icon pills\n- Slide-over right drawer for Patch Notes & Announcements with cleaner opacity and updated copy\n- Sleek floating bottom Play Dock with quick Renderer selector (Vulkan / DirectX 12 / OpenGL 3)\n- Compact \"•••\" Tools popover aligned directly under the button (Check Updates, Verify & Repair, Game Folder, Bug Report, Launcher Update & Badr Dev links)\n- Expanded Settings modal so all 4 sections including \"Check Launcher Update\" fit without scrolling\n- Full Arabic localization for Closed Beta key gate status, teaser card, and drawer notice\n- Preserved all core features: delta patching, resumable downloads, save backup/restore, Beta keys & Win32 system tray",
-  "released_at": "2026-12-21"
+  "exe_sha256": "6b233b7845eda711f10e93ab1e262cbf8ea89558a17b7e4b2cea16e5c70aefbc",
+  "exe_size": 8109568,
+  "notes": "- Self-updating Launcher via launcher_manifest.json\n- Unified LIVE / BETA channel switcher (optional invite code)\n- Install folder picker & real Pause/Resume HTTP Range downloads\n- Duplicate-instance guard & Safe Mode (OpenGL3 1280x720)\n- Badr Dev links bar & safe Bug Report tool\n- Arabic / English UI toggle & display settings\n- Save Backup / Restore manager & System Tray alerts\n- Rich patch notes with inline HTTPS images",
+  "released_at": "2026-12-23"
 }
