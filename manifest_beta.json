@@ -1,35 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.19",
+  "version": "0.1.0-beta.20",
   "exe_version": "0.1.0-beta.4",
   "min_exe_version": "0.1.0-beta.4",
-  "title": "Character Studio 2.0 & AAA Hairstyles Overhaul",
-  "patch_notes": "# Solaris & Lunaris — v0.1.0-beta.19\n\n### Character Studio 2.0 (Premium Redesign)\n- Completely rebuilt the Character Studio with a frosted-glass & brushed-gold AAA interface and an unobstructed 3D stage (orbit, pan, zoom, turntable, camera focus presets, and Studio Lighting Moods).\n- Expanded customization into **7 Advanced Tabs**: `BODY`, `FACE`, `HAIR`, `ARMOR`, `COLORS`, `GEAR`, and `AURA` with live 60 FPS preview, **Undo / Redo**, and **3 Saved Loadout Slots**.\n- Added animation-safe **real-time skeletal body sculpting** (Shoulders, Waist, Arm Bulk, Leg Length, Head Scale) while keeping feet firmly planted on the ground.\n- Added a custom **2D HSV Color Picker** supporting 8 independent armor & gear color zones, skin/eye tones, material finishes, and a live Stat Delta comparison dock.\n- Added in-studio **Motion & Physics Emotes** (Idle, Wave, Sprint, Leap) so you can preview hair and gear physics before equipping.\n\n### 2 New AAA Hairstyles & Hair Physics Overhaul\n- Added two brand-new AAA female hairstyles: **Silky Bob** and **High Fringe** (high ponytail with full front bangs, face-framing strands, and wrapped hair tie).\n- Upgraded all 5 AAA hairstyles (*Wolf Shag*, *Lara Croft*, *Wavy Bob*, *Silky Bob*, *High Fringe*) with our enhanced **Kajiya-Kay anisotropic hair shader** and seamless blended scalp caps.\n- Added deep hair controls: **Root-to-Tip Ombré**, Ombré Start, Gloss, Volume, Root AO, and Physics Intensity.\n- Fixed hair detaching or shifting during sprints, leaps, and rapid turns while keeping natural full-strand motion, and resolved rear nape/hairline gaps.\n- Regenerated crisp Studio thumbnails and added full **Arabic & English** localization across all new Studio controls and hairstyles.",
-  "released_at": "2026-12-21",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.19/SunAndMoonTemple.pck",
-  "pck_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
-  "pck_size": 165395276,
+  "title": "AAA Wardrobe (53 Items) + Full Glitch & Clipping Fix",
+  "patch_notes": "- Added 53 AAA wardrobe items (27 Lunaris / 26 Solaris): Eyewear, Jackets, Pants, Helmets & Shoes\n- Integrated ARMOR & GEAR tabs in Character Studio with auto-focus camera & 53 thumbnails\n- Fixed TressFXHair spikes when swapping outfits or focusing on shoes (simulate_offscreen enabled)\n- Added smart runtime layer fitting (pants tucked smoothly into boots/jackets, base belts hidden)\n- Trimmed glove forearm cuffs under jackets while keeping full hands & fingers intact\n- Re-baked & polished leather, silk tie (burgundy), ivory tuxedo, long duster (leg weights) & AR glass lenses\n- Fixed Lunaris AeroVisor strap alignment, ValkyrieHorned sapphire crystals, CorinthianGold bronze & SolarApexMoto gold visor\n- Patched all embedded GLB textures to lossless PNG for clean Godot 4.7.2 loading\n- Performance & stability: Alt+Tab/minimize render pause + updated live Studio hair settle",
+  "released_at": "2026-12-23",
+  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/SunAndMoonTemple.pck",
+  "pck_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
+  "pck_size": 594214804,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.4/SunAndMoonTemple_v0.1.0-beta.4.zip",
   "full_zip_sha256": "1ac52aea61160b440091f70f0ed041a407ecc63bcc41918c1ed4ae7d3e1d1c54",
   "full_zip_size": 168272697,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.10",
-      "from_sha256": "d58427bf8c965ee44a5cac417b1fe1a90284ac8dba77214b808dcc170546dfaf",
-      "to_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.13/patch_0.1.0-beta.10_to_0.1.0-beta.13.snp",
-      "sha256": "06fe937044a9d69c65281c3d3fdcc72a621748611ffd24ae622e4713172ba8d7",
-      "size": 347060
-    },
-    {
-      "from_version": "0.1.0-beta.11",
-      "from_sha256": "845b99105517060d30e2fde32ac5d2885c9a7497f74d5754834436e55b7bfa43",
-      "to_sha256": "fe49d358f8840e7f569037b7036f3d3a0435b926170cda803c73bf095f0a8373",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.14/patch_0.1.0-beta.11_to_0.1.0-beta.14.snp",
-      "sha256": "052cdf616fe00842941aa4c52007fca2d911bd159c2885ae304a29bbe2133121",
-      "size": 7943171
-    },
     {
       "from_version": "0.1.0-beta.14",
       "from_sha256": "fe49d358f8840e7f569037b7036f3d3a0435b926170cda803c73bf095f0a8373",
@@ -109,6 +93,22 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.19/patch_0.1.0-beta.17_to_0.1.0-beta.19.snp",
       "sha256": "880d4de75f99a1f3c479c2b4c161f3dffee00150802e474021ab407a2bf3c58d",
       "size": 15411500
+    },
+    {
+      "from_version": "0.1.0-beta.19",
+      "from_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
+      "to_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/patch_0.1.0-beta.19_to_0.1.0-beta.20.snp",
+      "sha256": "95548ee32d1c705f8971a93805119345ef455bff887eb6cc28e589888e6c4b55",
+      "size": 367873631
+    },
+    {
+      "from_version": "0.1.0-beta.18",
+      "from_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
+      "to_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/patch_0.1.0-beta.18_to_0.1.0-beta.20.snp",
+      "sha256": "ee69be5a5f956cf99776f07da19ea04bd44778ebe516240793af6f869a009a47",
+      "size": 379176518
     }
   ]
 }
