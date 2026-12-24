@@ -1,8 +1,8 @@
 {
   "version": "1.0.5",
-  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.5/SunAndMoonLauncher.exe",
-  "exe_sha256": "68f848d4a91e0e8c8e63eee903c8458619b42aac2cf0370eacfc4cd8f61eb091",
-  "exe_size": 13853696,
-  "notes": "",
+  "exe_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/launcher-v1.0.5/SunAndMoonLauncher-1.0.5.exe",
+  "exe_sha256": "ba3a7565022bd01f3d273bdc887897de5e68792d0cc8e0453c99fd43bcd3c3e1",
+  "exe_size": 13887488,
+  "notes": "Arabic interface and settings fixes. Refresh Beta invitations on submission and handle copied keys with extra spaces or punctuation.",
   "released_at": "2026-12-24"
 }
