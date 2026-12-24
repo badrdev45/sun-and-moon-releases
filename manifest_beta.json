@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.22",
+  "version": "0.1.0-beta.23",
   "exe_version": "0.1.0-beta.22",
   "min_exe_version": "0.1.0-beta.22",
-  "title": "Badr Dev Brand & 404 Fix",
-  "patch_notes": "- Rebranded Solaris & Lunaris under Badr Dev across splash, menus & launcher\n- Removed promotional Epic Games branding from boot splash & loading screens\n- Updated in-game co-op HUD labels for a cleaner studio experience\n- Fixed Launcher HTTP 404 status & patch notes display when a channel has no release yet\n- Tiny binary delta update via Rust + qbsdiff",
-  "released_at": "2026-12-23",
-  "pck_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.22/SunAndMoonTemple.pck",
-  "pck_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
-  "pck_size": 510628060,
+  "title": "Advanced graphics and smoother loading",
+  "patch_notes": "- Added advanced lighting, shadows, tone mapping and anti-aliasing controls.\n- Improved stage loading, settings menus and synchronization.\n- Saved hair customization separately for each hairstyle.",
+  "released_at": "2026-12-24",
+  "pck_url": "",
+  "pck_sha256": "94954132da0f11898806df94e86885ef86535da8c566279dddf293f797520b8e",
+  "pck_size": 510642320,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.22/SunAndMoonTemple_v0.1.0-beta.22.zip",
   "full_zip_sha256": "5bb1bb52daccf1659fc5f9a23dd45698d506388ae4c130ebf42856b17a02441c",
   "full_zip_size": 542284288,
@@ -109,6 +109,14 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/patch_0.1.0-beta.19_to_0.1.0-beta.21.snp",
       "sha256": "c55ba2049467ff090f2881b604ca6c03c44e44d113ef799703e234c0fef5527e",
       "size": 322027975
+    },
+    {
+      "from_version": "0.1.0-beta.22",
+      "from_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
+      "to_sha256": "94954132da0f11898806df94e86885ef86535da8c566279dddf293f797520b8e",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.23/patch_0.1.0-beta.22_to_0.1.0-beta.23.snp",
+      "sha256": "5579a8588bbd9e12a5bfa51c6237ba77946c381fca07538d76c70102617c3045",
+      "size": 671351
     }
   ]
 }
