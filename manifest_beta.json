@@ -1,115 +1,19 @@
 {
   "channel": "beta",
-  "version": "0.1.0-beta.23",
+  "version": "0.1.0-beta.24",
   "exe_version": "0.1.0-beta.22",
   "min_exe_version": "0.1.0-beta.22",
-  "title": "Advanced graphics and smoother loading",
-  "patch_notes": "- Added advanced lighting, shadows, tone mapping and anti-aliasing controls.\n- Improved stage loading, settings menus and synchronization.\n- Saved hair customization separately for each hairstyle.",
+  "title": "10 Bespoke Realms, Rivers & Sky Hunter",
+  "patch_notes": "- 10 bespoke realm kits & vista scenery (Giza, Acropolis, Fuji, Fjord, Machu, Agra, Paris, Great Wall, Rio, Atlantis)\n- Animated river shader with waves, sunlight reflection, rain ripples, water spray & looping pond ambience\n- New Sky Hunter winged enemy synced across co-op with telegraph warning and crouch dodge\n- Refactored exit portals, crouch stance, squad identity markers, and Atlas route map\n- Improved TressFX hair & beard shader (beard layer, head-space ombre, collar clearance)",
   "released_at": "2026-12-24",
   "pck_url": "",
-  "pck_sha256": "94954132da0f11898806df94e86885ef86535da8c566279dddf293f797520b8e",
-  "pck_size": 510642320,
+  "pck_sha256": "08b7eb672bb79919597827a2cec299ed6ef08f6abbde60855aab02d26f52c6de",
+  "pck_size": 547410316,
   "full_zip_url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.22/SunAndMoonTemple_v0.1.0-beta.22.zip",
   "full_zip_sha256": "5bb1bb52daccf1659fc5f9a23dd45698d506388ae4c130ebf42856b17a02441c",
   "full_zip_size": 542284288,
   "banner_url": "",
   "patches": [
-    {
-      "from_version": "0.1.0-beta.15",
-      "from_sha256": "a63af1162b8083b33205944f439bae1f4910a9fe30a21c5d721b3baabb026e91",
-      "to_sha256": "84fbe22346b2b76ab9818b9283016b77c55c63e65d772dfd25b7eabafc4b0be2",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.16/patch_0.1.0-beta.15_to_0.1.0-beta.16.snp",
-      "sha256": "5417ff49fc30e4853199e347aff8f61cc4dc8295c9b9251cbd7f35dae61ac0ca",
-      "size": 30229368
-    },
-    {
-      "from_version": "0.1.0-beta.14",
-      "from_sha256": "fe49d358f8840e7f569037b7036f3d3a0435b926170cda803c73bf095f0a8373",
-      "to_sha256": "84fbe22346b2b76ab9818b9283016b77c55c63e65d772dfd25b7eabafc4b0be2",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.16/patch_0.1.0-beta.14_to_0.1.0-beta.16.snp",
-      "sha256": "8a6644786471a59974b999690e4b130539aea4403bbf69c5759422e5cf3a6f42",
-      "size": 71586227
-    },
-    {
-      "from_version": "0.1.0-beta.16",
-      "from_sha256": "84fbe22346b2b76ab9818b9283016b77c55c63e65d772dfd25b7eabafc4b0be2",
-      "to_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.17/patch_0.1.0-beta.16_to_0.1.0-beta.17.snp",
-      "sha256": "f7efd31e2e46fd068a663a4c4a18f26afce703e25c3205b5d7ce9aebd442a04d",
-      "size": 22815051
-    },
-    {
-      "from_version": "0.1.0-beta.15",
-      "from_sha256": "a63af1162b8083b33205944f439bae1f4910a9fe30a21c5d721b3baabb026e91",
-      "to_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.17/patch_0.1.0-beta.15_to_0.1.0-beta.17.snp",
-      "sha256": "c99935349dab97f986158c4d838b35fd00a340ca1f31cc7e2320a711aeb7eb30",
-      "size": 22933699
-    },
-    {
-      "from_version": "0.1.0-beta.17",
-      "from_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
-      "to_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.18/patch_0.1.0-beta.17_to_0.1.0-beta.18.snp",
-      "sha256": "b0216a2fd84ba240f31b9efd7cf7cc246f8a8c8bdb00d35383ddcecd17566ab8",
-      "size": 189409
-    },
-    {
-      "from_version": "0.1.0-beta.16",
-      "from_sha256": "84fbe22346b2b76ab9818b9283016b77c55c63e65d772dfd25b7eabafc4b0be2",
-      "to_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.18/patch_0.1.0-beta.16_to_0.1.0-beta.18.snp",
-      "sha256": "06fb1ed00ef68e8499416700421354c0c0355c366138096653615976dfb5c3ed",
-      "size": 22816175
-    },
-    {
-      "from_version": "0.1.0-beta.18",
-      "from_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
-      "to_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.19/patch_0.1.0-beta.18_to_0.1.0-beta.19.snp",
-      "sha256": "002f00c8c8380672b755bf7034423b6989011eafddb52a7f191509a5291b4d1d",
-      "size": 15409553
-    },
-    {
-      "from_version": "0.1.0-beta.17",
-      "from_sha256": "2c8b51ac6edb4b5ec39cff18d58c7bf283a35679bfc1b777afb9b4c0bc26b0b4",
-      "to_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.19/patch_0.1.0-beta.17_to_0.1.0-beta.19.snp",
-      "sha256": "880d4de75f99a1f3c479c2b4c161f3dffee00150802e474021ab407a2bf3c58d",
-      "size": 15411500
-    },
-    {
-      "from_version": "0.1.0-beta.19",
-      "from_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
-      "to_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/patch_0.1.0-beta.19_to_0.1.0-beta.20.snp",
-      "sha256": "95548ee32d1c705f8971a93805119345ef455bff887eb6cc28e589888e6c4b55",
-      "size": 367873631
-    },
-    {
-      "from_version": "0.1.0-beta.18",
-      "from_sha256": "da6fc22ae370b335af2c2a467768a7de11538e9539855791b9e3c59a7cac6c58",
-      "to_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.20/patch_0.1.0-beta.18_to_0.1.0-beta.20.snp",
-      "sha256": "ee69be5a5f956cf99776f07da19ea04bd44778ebe516240793af6f869a009a47",
-      "size": 379176518
-    },
-    {
-      "from_version": "0.1.0-beta.20",
-      "from_sha256": "0ad2572b6fa8a03d5bf00344f7c2a6db4bb80abcaa75258a4634aa9d7eeb9cc6",
-      "to_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/patch_0.1.0-beta.20_to_0.1.0-beta.21.snp",
-      "sha256": "965d9eb26b0961b6a79131a312df72b057cb9e2031612504172d599d382ee1e5",
-      "size": 28928107
-    },
-    {
-      "from_version": "0.1.0-beta.19",
-      "from_sha256": "bcba02a5fdf9a1571576cfc2c332662b4309f0f7705b51385ab64bba17b6c7f9",
-      "to_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
-      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.21/patch_0.1.0-beta.19_to_0.1.0-beta.21.snp",
-      "sha256": "c55ba2049467ff090f2881b604ca6c03c44e44d113ef799703e234c0fef5527e",
-      "size": 322027975
-    },
     {
       "from_version": "0.1.0-beta.22",
       "from_sha256": "2fc02b5e517d2f04c02a8b3cbaafa6636e31c047c1148fa0200ce0d2b8538a1a",
@@ -117,6 +21,14 @@
       "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.23/patch_0.1.0-beta.22_to_0.1.0-beta.23.snp",
       "sha256": "5579a8588bbd9e12a5bfa51c6237ba77946c381fca07538d76c70102617c3045",
       "size": 671351
+    },
+    {
+      "from_version": "0.1.0-beta.23",
+      "from_sha256": "94954132da0f11898806df94e86885ef86535da8c566279dddf293f797520b8e",
+      "to_sha256": "08b7eb672bb79919597827a2cec299ed6ef08f6abbde60855aab02d26f52c6de",
+      "url": "https://github.com/badrdev45/sun-and-moon-releases/releases/download/v0.1.0-beta.24/patch_0.1.0-beta.23_to_0.1.0-beta.24.snp",
+      "sha256": "bc84816ab6c69cec675b2894e29310dd4cf9949f6f5d4ca6a5297d2c21597b20",
+      "size": 36256760
     }
   ]
 }
